@@ -1,0 +1,11 @@
+[package]
+name = "rust_engine"
+version = "0.1.0"
+edition = "2021"  # Use 2021 for maximum compatibility
+
+[lib]
+name = "rust_engine"
+crate-type = ["cdylib"]  # This is key for Python
+
+[dependencies]
+pyo3 = { version = "0.20", features = ["extension-module"] }
