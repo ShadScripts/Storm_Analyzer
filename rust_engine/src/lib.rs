@@ -26,7 +26,7 @@ pub fn calculate_weather_risk(
     // Wind risk: Stronger winds = higher risk, capped at 30km/h
     risk_score += wind.min(30.0) / 6.0;
     
-    // Weather condition risk: Different weather types have base risk levels
+    // Weather condition risk: Different weather types have base risk levels, could and should be optimizd later with an actual related .db for accident statistics.
     let weather_risk = match weather {
         "drizzle" => 1.0,  // Light rain - low risk
         "rain"    => 3.0,  // Regular rain - medium risk
